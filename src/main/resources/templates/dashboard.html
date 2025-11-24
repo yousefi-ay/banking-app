@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Bankify - Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <span class="navbar-brand">Bankify Dashboard</span>
+        <a href="/logout" class="btn btn-outline-light">Logout</a>
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <div class="text-center mb-4">
+        <h2>Welcome to Bankify</h2>
+        <p class="text-muted">Choose an action below</p>
+    </div>
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-3 mb-3">
+            <a class="text-decoration-none" href="/register">
+                <div class="card shadow-sm text-center p-4">
+                    <h5>➕ Register Customer</h5>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <a class="text-decoration-none" href="/account/create">
+                <div class="card shadow-sm text-center p-4">
+                    <h5>🏦 Create Account</h5>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <a class="text-decoration-none" href="/account/deposit">
+                <div class="card shadow-sm text-center p-4">
+                    <h5>💰 Deposit Money</h5>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <a class="text-decoration-none" href="/account/withdraw">
+                <div class="card shadow-sm text-center p-4">
+                    <h5>💸 Withdraw Money</h5>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
